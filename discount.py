@@ -7,8 +7,13 @@ elif(amt<=5000):
 else:
     discount=(amt*15)/100
 
-finalamount=amt-discount
+discountedamount=amt-discount
+gst=discountedamount*0.05
+
+finalamount=discountedamount+gst
 
 print("Amount:",amt)
 print("Discount:",discount)
+print("Discounted amount:",discountedamount)
+print("GST:",gst)
 print("Final amount:",finalamount)
